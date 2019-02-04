@@ -9,3 +9,10 @@ papayaContainers[0].viewer.getCurrentScreenVolIndex()
 
 ## Set the currently selected overlay
 papayaContainers[0].viewer.setCurrentScreenVol(3)
+
+
+## Changing the MIN value for the current screen volume
+papayaContainers[0].viewer.screenVolumes[2].screenMin =0.995;
+ papayaContainers[0].viewer.drawViewer(true, false);
+ papayaContainers[0].viewer.setCurrentScreenVol(2)
+
