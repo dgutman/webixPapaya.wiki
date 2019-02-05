@@ -13,7 +13,8 @@ papayaContainers[0].viewer.setCurrentScreenVol(3)
 
 ## Changing the MIN value for the current screen volume
 papayaContainers[0].viewer.screenVolumes[2].screenMin =0.995;
-papayaContainers[0].viewer.screenVolumes[2].updateScreenRange() // update 255x(max/min) ratio for colorspace mapping
+* update 255x(max/min) ratio for colorspace mapping
+papayaContainers[0].viewer.screenVolumes[2].updateScreenRange() 
  papayaContainers[0].viewer.drawViewer(true, false);
  papayaContainers[0].viewer.setCurrentScreenVol(2)
 
