@@ -17,7 +17,7 @@ papayaContainers[0].viewer.setCurrentScreenVol(3)
 * update 255x(max/min) ratio for colorspace mapping
 `papayaContainers[0].viewer.screenVolumes[layerN].updateScreenRange()`
 * update viewer \n
-`papayaContainers[0].viewer.drawViewer(true, false);`
+<p>`papayaContainers[0].viewer.drawViewer(true, false);`
 * update selection
 `papayaContainers[0].viewer.setCurrentScreenVol(layerN)`
 
